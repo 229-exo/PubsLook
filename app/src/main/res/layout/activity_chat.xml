@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#F5F0FF">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header" android:padding="16dp">
+        <TextView android:id="@+id/txtChatNom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="18sp" android:textStyle="bold" android:textColor="#FFFFFF" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:padding="16dp">
+        <TextView android:id="@+id/txtChat" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:lineSpacingExtra="6dp" />
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp" android:background="#FFFFFF">
+        <EditText android:id="@+id/edtMsg" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:hint="Écris ton message..." android:background="@drawable/bg_search" android:padding="12dp" />
+        <Button android:id="@+id/btnSend" android:layout_width="60dp" android:layout_height="50dp" android:text="➤" android:backgroundTint="#6C2BD9" android:layout_marginStart="8dp" />
+    </LinearLayout>
+</LinearLayout>
