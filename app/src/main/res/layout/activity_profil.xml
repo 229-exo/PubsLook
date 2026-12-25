@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F0FF">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Créer mon commerce" android:textSize="24sp" android:textStyle="bold" android:textColor="#6C2BD9" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Visible dans le monde entier 🌍" android:textColor="#888888" android:layout_marginTop="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nom du commerce" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <EditText android:id="@+id/edtNom" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Ex: Ma Boutique Paris" android:background="@drawable/bg_search" android:padding="12dp" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pays" android:textStyle="bold" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/spinnerPays" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_search" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ville" android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/edtVille" android:layout_width="match_parent" android:layout_height="50dp" android:hint="Ex: Paris, Lagos, Cotonou..." android:background="@drawable/bg_search" android:padding="12dp" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Catégorie" android:textStyle="bold" android:layout_marginTop="16dp" />
+        <Spinner android:id="@+id/spinnerCategorie" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_search" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Téléphone / WhatsApp" android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/edtPhone" android:layout_width="match_parent" android:layout_height="50dp" android:hint="+229, +33, +234..." android:inputType="phone" android:background="@drawable/bg_search" android:padding="12dp" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Description" android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/edtDesc" android:layout_width="match_parent" android:layout_height="100dp" android:hint="Décris ton commerce..." android:gravity="top" android:background="@drawable/bg_search" android:padding="12dp" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/btnCreer" android:layout_width="match_parent" android:layout_height="55dp" android:text="PUBLIER MON COMMERCE DANS LE MONDE →" android:backgroundTint="#6C2BD9" android:layout_marginTop="24dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Gratuit pour commencer. Ton commerce sera visible par tout le monde." android:gravity="center" android:textColor="#888888" android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>

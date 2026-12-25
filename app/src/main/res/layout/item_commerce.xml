@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+        <LinearLayout android:layout_width="60dp" android:layout_height="60dp" android:gravity="center" android:background="@drawable/bg_header">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🛍️" android:textSize="26sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+            <TextView android:id="@+id/txtNomItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textStyle="bold" />
+            <TextView android:id="@+id/txtVilleItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" />
+            <TextView android:id="@+id/txtNoteItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FF8A00" android:layout_marginTop="2dp" />
+            <TextView android:id="@+id/txtDescItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#888888" android:textSize="13sp" android:layout_marginTop="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

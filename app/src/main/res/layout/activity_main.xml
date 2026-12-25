@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F0FF">
+
+    <!-- HEADER DEGRADE VIOLET-ORANGE -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_header"
+        android:padding="16dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="PubsLook" android:textSize="26sp" android:textStyle="bold" android:textColor="#FFFFFF" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔔" android:textSize="22sp" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Trouvez. Contactez. Achetez." android:textColor="#FFFFFF" android:layout_marginTop="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Entreprises, boutiques et commerçants près de chez vous" android:textSize="20sp" android:textStyle="bold" android:textColor="#FFFFFF" android:layout_marginTop="12dp" />
+        <EditText android:layout_width="match_parent" android:layout_height="50dp" android:hint="Rechercher un commerce, un produit..." android:background="@drawable/bg_search" android:padding="12dp" android:layout_marginTop="16dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌍 Tous les pays  •  📍 Ma ville" android:textColor="#FFFFFF" android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <!-- CATEGORIES -->
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" Tout " android:background="@drawable/bg_search" android:padding="8dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 🏢 Entreprises " android:background="@drawable/bg_search" android:padding="8dp" android:layout_marginStart="8dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 🛍️ Boutiques " android:background="@drawable/bg_search" android:padding="8dp" android:layout_marginStart="8dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 🧑‍💼 Commerçants " android:background="@drawable/bg_search" android:padding="8dp" android:layout_marginStart="8dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" 🍽️ Restaurants " android:background="@drawable/bg_search" android:padding="8dp" android:layout_marginStart="8dp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Commerces à la une" android:textSize="18sp" android:textStyle="bold" android:layout_marginStart="16dp" android:layout_marginTop="16dp" />
+
+    <!-- LISTE -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerCommerces"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- MENU BAS -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="60dp" android:orientation="horizontal" android:background="#FFFFFF" android:gravity="center">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="🏠\nAccueil" android:gravity="center" android:textColor="#6C2BD9" android:textStyle="bold" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="🛍️\nCommerces" android:gravity="center" />
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="❤️\nFavoris" android:gravity="center" />
+        <LinearLayout android:id="@+id/btnProfil" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:gravity="center"><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👤\nProfil" android:gravity="center" /></LinearLayout>
+    </LinearLayout>
+</LinearLayout>
